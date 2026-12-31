@@ -1,0 +1,10 @@
+service:   hello
+repository: 0xste/stonekey-example @ c7ff894e8350eb385ec5469931f6dee7aa764487
+namespace: 0xste--stonekey-example
+cluster:   kind/development/eu-west/local-dev-1 (target: local, storage: s3, kind region: eu-west-1)
+placement: global [eu-west]
+chart:     workload 0.2.0 @ 704197f (tenant/chart)
+values (lowest to highest precedence):
+  - platform/targets/local.yaml
+  - /home/runner/work/stonekey/stonekey/tenant/deploy/base/values.yaml
+  - <platform identity: global.env/region/regions>
