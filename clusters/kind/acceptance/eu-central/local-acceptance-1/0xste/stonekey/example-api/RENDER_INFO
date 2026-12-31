@@ -1,0 +1,11 @@
+service:   example-api
+repository: 0xste/stonekey @ 704197fac084203440f6953e3bfbca035e06f7a0
+namespace: 0xste--stonekey
+cluster:   kind/acceptance/eu-central/local-acceptance-1 (target: local, storage: s3-compatible, kind region: eu-central-1)
+placement: global [eu-central]
+chart:     workload 0.2.0 @ 704197f (tenant/chart)
+values (lowest to highest precedence):
+  - platform/targets/local.yaml
+  - /home/runner/work/stonekey/stonekey/tenant/tenant/example-service/deploy/base/values.yaml
+  - /home/runner/work/stonekey/stonekey/tenant/tenant/example-service/deploy/env/acceptance/values.yaml
+  - <platform identity: global.env/region/regions>
