@@ -20,9 +20,10 @@ chart:
   version: "0.2.2"
   source: "charts/workload"
 platform:
-  commit: "cc019dc"
+  commit: "7681494"
+  cli: "v0.1.0"
+# lowest to highest precedence
 values:
-  # lowest to highest precedence
   - "platform/targets/local.yaml"
   - ".stonekey/greeter/values.yaml"
   - "platform identity"
