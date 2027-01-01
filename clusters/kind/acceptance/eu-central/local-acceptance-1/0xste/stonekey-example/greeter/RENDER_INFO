@@ -2,7 +2,7 @@ service: "greeter"
 namespace: "0xste--stonekey-example"
 source:
   repository: "0xste/stonekey-example"
-  commit: "fa236a826092e4e68e9d81615e84a30eae6035aa"
+  commit: "3c6c667b0c2eea2f93ad5fb947fd0686fdc24309"
 cluster:
   name: "local-acceptance-1"
   provider: "kind"
