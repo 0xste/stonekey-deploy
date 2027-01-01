@@ -2,7 +2,7 @@ service: "hello"
 namespace: "0xste--stonekey-example"
 source:
   repository: "0xste/stonekey-example"
-  commit: "a7c5e0fa2462b093d21a70ecdb88a951b8be78a4"
+  commit: "fff3e2f443ee8f5803ff04ee8ac839f017ed53a6"
 cluster:
   name: "local-acceptance-1"
   provider: "kind"
