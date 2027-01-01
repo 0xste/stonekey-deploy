@@ -17,10 +17,10 @@ placement:
     - "eu-west"
 chart:
   name: "workload"
-  version: "0.2.1"
+  version: "0.2.2"
   source: "charts/workload"
 platform:
-  commit: "de2b17b"
+  commit: "f4e9258"
 values:
   # lowest to highest precedence
   - "platform/targets/local.yaml"

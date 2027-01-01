@@ -6,7 +6,7 @@ metadata:
   name: hello
   namespace: 0xste--stonekey-example
   labels:
-    helm.sh/chart: workload-0.2.1
+    helm.sh/chart: workload-0.2.2
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: hello
     app.kubernetes.io/instance: hello
@@ -32,7 +32,7 @@ metadata:
   name: hello
   namespace: 0xste--stonekey-example
   labels:
-    helm.sh/chart: workload-0.2.1
+    helm.sh/chart: workload-0.2.2
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: hello
     app.kubernetes.io/instance: hello
@@ -52,7 +52,7 @@ metadata:
   name: hello
   namespace: 0xste--stonekey-example
   labels:
-    helm.sh/chart: workload-0.2.1
+    helm.sh/chart: workload-0.2.2
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: hello
     app.kubernetes.io/instance: hello
@@ -81,7 +81,7 @@ metadata:
   name: hello
   namespace: 0xste--stonekey-example
   labels:
-    helm.sh/chart: workload-0.2.1
+    helm.sh/chart: workload-0.2.2
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: hello
     app.kubernetes.io/instance: hello
@@ -240,7 +240,7 @@ metadata:
   name: hello
   namespace: 0xste--stonekey-example
   labels:
-    helm.sh/chart: workload-0.2.1
+    helm.sh/chart: workload-0.2.2
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: hello
     app.kubernetes.io/instance: hello

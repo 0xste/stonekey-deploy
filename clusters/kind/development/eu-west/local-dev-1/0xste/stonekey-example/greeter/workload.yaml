@@ -6,7 +6,7 @@ metadata:
   name: greeter
   namespace: 0xste--stonekey-example
   labels:
-    helm.sh/chart: workload-0.2.1
+    helm.sh/chart: workload-0.2.2
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: greeter
     app.kubernetes.io/instance: greeter
@@ -32,7 +32,7 @@ metadata:
   name: greeter
   namespace: 0xste--stonekey-example
   labels:
-    helm.sh/chart: workload-0.2.1
+    helm.sh/chart: workload-0.2.2
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: greeter
     app.kubernetes.io/instance: greeter
@@ -52,7 +52,7 @@ metadata:
   name: greeter
   namespace: 0xste--stonekey-example
   labels:
-    helm.sh/chart: workload-0.2.1
+    helm.sh/chart: workload-0.2.2
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: greeter
     app.kubernetes.io/instance: greeter
@@ -81,7 +81,7 @@ metadata:
   name: greeter
   namespace: 0xste--stonekey-example
   labels:
-    helm.sh/chart: workload-0.2.1
+    helm.sh/chart: workload-0.2.2
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: greeter
     app.kubernetes.io/instance: greeter
@@ -232,7 +232,7 @@ metadata:
   name: greeter
   namespace: 0xste--stonekey-example
   labels:
-    helm.sh/chart: workload-0.2.1
+    helm.sh/chart: workload-0.2.2
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: greeter
     app.kubernetes.io/instance: greeter
