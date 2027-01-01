@@ -20,8 +20,8 @@ chart:
   version: "0.2.2"
   source: "charts/workload"
 platform:
-  commit: "58b5202"
-  cli: "v0.2.0"
+  commit: "45f816b"
+  cli: "v0.3.0"
 # lowest to highest precedence
 values:
   - "platform/targets/local.yaml"
