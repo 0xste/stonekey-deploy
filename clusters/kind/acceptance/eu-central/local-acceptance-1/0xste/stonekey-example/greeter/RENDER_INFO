@@ -2,7 +2,7 @@ service: "greeter"
 namespace: "0xste--stonekey-example"
 source:
   repository: "0xste/stonekey-example"
-  commit: "fff3e2f443ee8f5803ff04ee8ac839f017ed53a6"
+  commit: "fa236a826092e4e68e9d81615e84a30eae6035aa"
 cluster:
   name: "local-acceptance-1"
   provider: "kind"
@@ -26,4 +26,5 @@ platform:
 values:
   - "platform/targets/local.yaml"
   - ".stonekey/greeter/values.yaml"
+  - ".stonekey/greeter/acceptance/values.yaml"
   - "platform identity"
