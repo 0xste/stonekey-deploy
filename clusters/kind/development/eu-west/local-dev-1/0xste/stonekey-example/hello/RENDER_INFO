@@ -2,7 +2,7 @@ service: "hello"
 namespace: "0xste--stonekey-example"
 source:
   repository: "0xste/stonekey-example"
-  commit: "505b8b1ae9a6e6caa9c75d41ad904e3204901e2d"
+  commit: "088bfe92a098e6581c18c3654a6213799d133ff4"
 cluster:
   name: "local-dev-1"
   provider: "kind"
@@ -20,9 +20,9 @@ chart:
   version: "0.2.2"
   source: "charts/workload"
 platform:
-  commit: "f4e9258"
+  commit: "33ecbee"
 values:
   # lowest to highest precedence
   - "platform/targets/local.yaml"
-  - "hello/deploy/base/values.yaml"
+  - ".stonekey/hello/values.yaml"
   - "platform identity"
