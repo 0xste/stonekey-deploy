@@ -10,7 +10,7 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: hello
     app.kubernetes.io/instance: hello
-    app.kubernetes.io/version: "1.31-alpine"
+    app.kubernetes.io/version: "e176292ef7733ec367e3fc4a657095cd46f9e0a3"
     platform.stonekey.xyz/target: local
     stonekey.xyz/env: "acceptance"
     stonekey.xyz/region: "eu-central"
@@ -36,7 +36,7 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: hello
     app.kubernetes.io/instance: hello
-    app.kubernetes.io/version: "1.31-alpine"
+    app.kubernetes.io/version: "e176292ef7733ec367e3fc4a657095cd46f9e0a3"
     platform.stonekey.xyz/target: local
     stonekey.xyz/env: "acceptance"
     stonekey.xyz/region: "eu-central"
@@ -56,7 +56,7 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: hello
     app.kubernetes.io/instance: hello
-    app.kubernetes.io/version: "1.31-alpine"
+    app.kubernetes.io/version: "e176292ef7733ec367e3fc4a657095cd46f9e0a3"
     platform.stonekey.xyz/target: local
     stonekey.xyz/env: "acceptance"
     stonekey.xyz/region: "eu-central"
@@ -85,7 +85,7 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: hello
     app.kubernetes.io/instance: hello
-    app.kubernetes.io/version: "1.31-alpine"
+    app.kubernetes.io/version: "e176292ef7733ec367e3fc4a657095cd46f9e0a3"
     platform.stonekey.xyz/target: local
     stonekey.xyz/env: "acceptance"
     stonekey.xyz/region: "eu-central"
@@ -108,7 +108,7 @@ spec:
       labels:
         app.kubernetes.io/name: hello
         app.kubernetes.io/instance: hello
-        app.kubernetes.io/version: "1.31-alpine"
+        app.kubernetes.io/version: "e176292ef7733ec367e3fc4a657095cd46f9e0a3"
         platform.stonekey.xyz/target: local
         stonekey.xyz/env: "acceptance"
         stonekey.xyz/region: "eu-central"
@@ -149,7 +149,7 @@ spec:
           whenUnsatisfiable: ScheduleAnyway
       containers:
         - name: nginx
-          image: "10.96.50.50:5000/stonekey/nginx:1.31-alpine@sha256:91ef99031c8597c197829080207d8c44cf057ec0f9bbd3b1bfe5824281b4900c"
+          image: "ghcr.io/0xste/stonekey/nginx:e176292ef7733ec367e3fc4a657095cd46f9e0a3@sha256:f0f229c762dbae982cdf8b3017730342f7cd5728190062d8e5a5cd15a6e84442"
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
@@ -167,7 +167,7 @@ spec:
             - name: OTEL_EXPORTER_OTLP_PROTOCOL
               value: "grpc"
             - name: OTEL_RESOURCE_ATTRIBUTES
-              value: "service.name=hello,service.namespace=0xste--stonekey-example,service.version=1.31-alpine"
+              value: "service.name=hello,service.namespace=0xste--stonekey-example,service.version=e176292ef7733ec367e3fc4a657095cd46f9e0a3"
             - name: OTEL_TRACES_EXPORTER
               value: "otlp"
             - name: OTEL_METRICS_EXPORTER
@@ -244,7 +244,7 @@ metadata:
     app.kubernetes.io/managed-by: Helm
     app.kubernetes.io/name: hello
     app.kubernetes.io/instance: hello
-    app.kubernetes.io/version: "1.31-alpine"
+    app.kubernetes.io/version: "e176292ef7733ec367e3fc4a657095cd46f9e0a3"
     platform.stonekey.xyz/target: local
     stonekey.xyz/env: "acceptance"
     stonekey.xyz/region: "eu-central"

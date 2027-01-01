@@ -1,0 +1,28 @@
+service: "greeter"
+namespace: "0xste--stonekey-example"
+source:
+  repository: "0xste/stonekey-example"
+  commit: "505b8b1ae9a6e6caa9c75d41ad904e3204901e2d"
+cluster:
+  name: "local-dev-1"
+  provider: "kind"
+  environment: "development"
+  region: "eu-west"
+  providerRegion: "eu-west-1"
+  target: "local"
+  storage: "s3"
+placement:
+  mode: "global"
+  regions:
+    - "eu-west"
+chart:
+  name: "workload"
+  version: "0.2.1"
+  source: "charts/workload"
+platform:
+  commit: "e176292"
+values:
+  # lowest to highest precedence
+  - "platform/targets/local.yaml"
+  - "greeter/deploy/base/values.yaml"
+  - "platform identity"

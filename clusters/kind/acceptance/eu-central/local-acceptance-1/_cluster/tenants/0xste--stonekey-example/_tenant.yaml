@@ -6,7 +6,7 @@ metadata:
   labels:
     stonekey.xyz/tenant: "0xste--stonekey-example"
     stonekey.xyz/gateway-access: "true"
-    stonekey.xyz/unsigned-images: reported # policy image-build goes by it
+    stonekey.xyz/unsigned-images: refused # policy image-build goes by it
     pod-security.kubernetes.io/enforce: restricted
     pod-security.kubernetes.io/warn: restricted
 ---
@@ -73,9 +73,9 @@ metadata:
   namespace: 0xste--stonekey-example
   annotations: { argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true } # a new cluster may not have Kyverno yet
 spec:
-  validationActions: [Audit]
-  failurePolicy: Ignore # when Kyverno doesn't answer
-  webhookConfiguration: { timeoutSeconds: 10 }
+  validationActions: [Deny]
+  failurePolicy: Fail # when Kyverno doesn't answer
+  webhookConfiguration: { timeoutSeconds: 20 } # the first look at an image signed on GitHub took 7
   matchConstraints:
     resourceRules:
       - { apiGroups: [""], apiVersions: [v1], operations: [CREATE, UPDATE], resources: [pods] }
