@@ -20,7 +20,7 @@ chart:
   version: "0.2.2"
   source: "charts/workload"
 platform:
-  commit: "2562e93"
+  commit: "5be6b2c"
   cli: "v0.2.0"
 # lowest to highest precedence
 values:
