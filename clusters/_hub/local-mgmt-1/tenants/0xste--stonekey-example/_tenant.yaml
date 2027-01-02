@@ -36,6 +36,7 @@ spec:
     - { group: apps, kind: Deployment }
     - { group: autoscaling, kind: HorizontalPodAutoscaler }
     - { group: externaldns.k8s.io, kind: DNSEndpoint }
+    - { group: gateway.envoyproxy.io, kind: BackendTrafficPolicy }
     - { group: gateway.networking.k8s.io, kind: HTTPRoute }
     - { group: policy, kind: PodDisruptionBudget }
   destinationServiceAccounts: [{ server: "*", namespace: 0xste--stonekey-example, defaultServiceAccount: "tenant-deployers:0xste--stonekey-example" }]

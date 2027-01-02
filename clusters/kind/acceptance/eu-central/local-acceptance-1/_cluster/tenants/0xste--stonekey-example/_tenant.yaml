@@ -51,6 +51,7 @@ rules:
   - { apiGroups: [apps], resources: [deployments], verbs: [get, create, update, patch, delete] }
   - { apiGroups: [autoscaling], resources: [horizontalpodautoscalers], verbs: [get, create, update, patch, delete] }
   - { apiGroups: [externaldns.k8s.io], resources: [dnsendpoints], verbs: [get, create, update, patch, delete] }
+  - { apiGroups: [gateway.envoyproxy.io], resources: [backendtrafficpolicies], verbs: [get, create, update, patch, delete] }
   - { apiGroups: [gateway.networking.k8s.io], resources: [httproutes], verbs: [get, create, update, patch, delete] }
   - { apiGroups: [policy], resources: [poddisruptionbudgets], verbs: [get, create, update, patch, delete] }
   # For the owners' page: what runs, its log and what happened to it.
